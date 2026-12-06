@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RW Multiservices – Réparation, dépannage, petits travaux | Vallée des Belleville</title>
+<meta name="description" content="RW Multiservices : réparation, dépannage, petits travaux, montage et installation dans la Vallée des Belleville. Hiver 2026/27. Appel ou WhatsApp : +33 6 69 18 56 19.">
+<meta property="og:title" content="RW Multiservices – Vallée des Belleville">
+<meta property="og:description" content="Réparation, dépannage, petits travaux, montage et installation. Hiver 2026/27.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2433'/%3E%3Cpath d='M8 44 28 14l8 12 6-8 14 26z' fill='%23f26a21'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#1f2433;--navy2:#2b3146;--orange:#f26a21;--ice:#e8f3fb;--sky:#bcdcf1;--ink:#1b1f2a;--mut:#5b6475;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e6ebf0}
+.bar{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;font-style:italic;font-weight:900;color:var(--navy);letter-spacing:-.5px}
+.logo b{font-size:28px;line-height:1}
+.logo b i{color:var(--orange);font-style:italic}
+.logo small{font-size:11px;letter-spacing:.5px;font-weight:800;text-transform:uppercase}
+.lang{display:flex;gap:6px}
+.lang button{border:1.5px solid #cdd6df;background:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;cursor:pointer;color:var(--navy)}
+.lang button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.hero{position:relative;background:linear-gradient(180deg,#d6ebf8 0%,#f1f8fd 70%,#fff 100%);overflow:hidden;padding:44px 0 120px}
+.hero svg.mt{position:absolute;right:0;bottom:0;width:100%;max-width:980px;height:auto;opacity:.95}
+.hero .wrap{position:relative}
+.badge{display:inline-block;background:var(--orange);color:#fff;font-style:italic;font-weight:800;padding:6px 16px;transform:skew(-8deg);margin-bottom:16px;font-size:15px}
+h1{font-size:clamp(30px,6.4vw,54px);line-height:1.05;color:var(--navy);font-weight:900;letter-spacing:-1px;max-width:15em}
+.lead{margin-top:14px;font-size:clamp(16px,2.6vw,19px);color:#34405a;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 20px;border-radius:12px;font-weight:800;text-decoration:none;font-size:16px;border:0;cursor:pointer}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.btn.call{background:var(--orange);color:#fff}
+.btn.wa{background:var(--wa);color:#073b1c}
+.btn.dark{background:var(--navy);color:#fff}
+.num{margin-top:12px;font-weight:800;color:var(--navy);font-size:20px}
+section{padding:56px 0}
+h2{font-size:clamp(24px,4.4vw,34px);color:var(--navy);font-weight:900;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--mut);max-width:38em;margin-bottom:26px}
+.services{background:var(--navy);color:#fff;border-top:6px solid var(--orange)}
+.services h2{color:#fff}.services .sub{color:#c3cadb}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--navy2);border-radius:16px;padding:22px}
+.card svg{width:42px;height:42px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.card h3{font-size:20px}
+.card em{display:block;color:#aeb8d0;font-size:14px;margin-bottom:10px}
+.card ul{list-style:none;color:#dfe5f2;font-size:15px}
+.card li{padding:3px 0 3px 16px;position:relative}
+.card li:before{content:"";position:absolute;left:0;top:.8em;width:7px;height:7px;background:var(--orange);border-radius:50%}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{background:var(--ice);border-radius:16px;padding:22px;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font-weight:900;margin-bottom:10px}
+.step h3{color:var(--navy);margin-bottom:4px}
+.step p{color:#46506a;font-size:15px}
+.area{background:#f6f9fc}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{background:#fff;border:1.5px solid #d3dde8;border-radius:999px;padding:8px 14px;font-weight:700;color:var(--navy);font-size:15px}
+form{display:grid;gap:12px;max-width:560px}
+label{font-weight:700;font-size:14px;color:var(--navy)}
+input,select,textarea{width:100%;margin-top:4px;padding:13px 14px;border:1.5px solid #cdd6df;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.note{font-size:13px;color:var(--mut)}
+footer{background:var(--navy);color:#c3cadb;padding:30px 0 90px;font-size:14px}
+footer a{color:#fff}
+.fab{position:fixed;right:14px;bottom:14px;z-index:30;display:flex;gap:10px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.fab svg{width:28px;height:28px;fill:#fff}
+@media(min-width:760px){.fab{display:none}footer{padding-bottom:30px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="#top" aria-label="RW Multiservices"><b>R<i>W</i></b><small>Multiservices</small></a>
+  <div class="lang" role="group" aria-label="Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <svg class="mt" viewBox="0 0 900 360" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb2dc"/><stop offset="1" stop-color="#e9f4fb"/></linearGradient></defs>
+    <path d="M0 360V250L140 170l70 50 120-150 110 130 90-70 150 160 80-60 140 100v80z" fill="url(#g)" opacity=".65"/>
+    <path d="M200 360 360 120l90 110 70-60 160 190z" fill="#4f86b8" opacity=".85"/>
+    <path d="M360 120l60 80-40-18-30 30-30-40z M520 170l40 40-30-8-25 20z" fill="#fff"/>
+    <g fill="#2a4a45"><path d="M790 360l22-90 22 90z M830 360l18-70 18 70z M865 360l16-80 16 80z"/></g></svg>
+  <div class="wrap">
+    <span class="badge" data-i="season">Hiver 2026/27</span>
+    <h1 data-i="h1">Un coup de main fiable dans la Vallée des Belleville.</h1>
+    <p class="lead" data-i="lead">Réparation, dépannage, petits travaux, montage et installation pour propriétaires, locataires saisonniers, gestionnaires de chalets et commerces.</p>
+    <div class="cta">
+      <a class="btn call" href="tel:+33669185619"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span data-i="call">Appeler</span></a>
+      <a class="btn wa" href="https://wa.me/33669185619" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <p class="num">+33 6 69 18 56 19</p>
+  </div>
+</div>
+
+<section class="services" id="services"><div class="wrap">
+  <h2 data-i="sTitle">Nos services</h2>
+  <p class="sub" data-i="sSub">Une seule personne à appeler pour tout ce qui doit être réglé vite, et bien.</p>
+  <div class="grid">
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.2-.5-.5-2.2z"/></svg><h3 data-i="c1t">Réparation</h3><em>Repair</em><ul data-list="c1"></ul></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M12 3v2M4.5 6l1.4 1.4M19.5 6l-1.4 1.4M6 17a6 6 0 0 1 12 0M4 20h16"/></svg><h3 data-i="c2t">Dépannage</h3><em>Troubleshooting</em><ul data-list="c2"></ul></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M3 8h11v5H3zM14 9h6M7 13v7h4v-7"/></svg><h3 data-i="c3t">Petits travaux</h3><em>Small jobs</em><ul data-list="c3"></ul></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M3 4h18v7H3zM3 11h18v9H3zM10 7.5h4M10 15.5h4"/></svg><h3 data-i="c4t">Montage et installation</h3><em>Assembly &amp; installation</em><ul data-list="c4"></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-i="hTitle">Comment ça marche</h2>
+  <p class="sub" data-i="hSub">Simple, rapide, sans surprise.</p>
+  <div class="steps">
+    <div class="step"><h3 data-i="s1t">Vous écrivez ou appelez</h3><p data-i="s1p">Décrivez le problème par WhatsApp, avec une photo si possible.</p></div>
+    <div class="step"><h3 data-i="s2t">On vous répond vite</h3><p data-i="s2p">Estimation claire et créneau d'intervention, urgences en priorité.</p></div>
+    <div class="step"><h3 data-i="s3t">C'est réglé</h3><p data-i="s3p">Intervention soignée, chalet ou appartement laissé propre.</p></div>
+  </div>
+</div></section>
+
+<section class="area" id="zone"><div class="wrap">
+  <h2 data-i="aTitle">Où intervenons-nous&nbsp;?</h2>
+  <p class="sub" data-i="aSub">Dans toute la Vallée des Belleville.</p>
+  <div class="chips"><span class="chip">Val Thorens</span><span class="chip">Les Menuires</span><span class="chip">Saint-Martin-de-Belleville</span><span class="chip">Saint-Jean-de-Belleville</span><span class="chip" data-i="aOther">Autres hameaux sur demande</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 data-i="fTitle">Demander un devis</h2>
+  <p class="sub" data-i="fSub">Remplissez ce formulaire : il ouvre WhatsApp avec votre message déjà rédigé.</p>
+  <form id="f">
+    <label><span data-i="fName">Nom</span><input name="n" required autocomplete="name"></label>
+    <label><span data-i="fPlace">Lieu (station, résidence, chalet)</span><input name="p" required></label>
+    <label><span data-i="fType">Type d'intervention</span>
+      <select name="t"><option data-i="o1">Réparation</option><option data-i="o2">Dépannage urgent</option><option data-i="o3">Petits travaux</option><option data-i="o4">Montage / installation</option><option data-i="o5">Autre</option></select></label>
+    <label><span data-i="fMsg">Détails</span><textarea name="m" required></textarea></label>
+    <button class="btn wa" type="submit"><span data-i="fSend">Envoyer par WhatsApp</span></button>
+    <a id="wo" class="btn wa" target="_blank" rel="noopener" hidden href="#"><span data-i="fOpen">Ouvrir WhatsApp</span></a>
+    <p class="note" data-i="fNote">Vous préférez parler ? Appelez le +33 6 69 18 56 19.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>RW Multiservices</strong> · Vallée des Belleville · <a href="tel:+33669185619">+33 6 69 18 56 19</a></p>
+  <p style="margin-top:6px"><span data-i="legal">SIRET : [à compléter] · Assurance responsabilité civile professionnelle : [à compléter]</span></p>
+</div></footer>
+
+<div class="fab"><a href="tel:+33669185619" style="background:var(--orange)" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></a><a href="https://wa.me/33669185619" target="_blank" rel="noopener" style="background:var(--wa)" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a></div>
+
+<script>
+var T={
+fr:{season:"Hiver 2026/27",h1:"Un coup de main fiable dans la Vallée des Belleville.",lead:"Réparation, dépannage, petits travaux, montage et installation pour propriétaires, locataires saisonniers, gestionnaires de chalets et commerces.",call:"Appeler",
+sTitle:"Nos services",sSub:"Une seule personne à appeler pour tout ce qui doit être réglé vite, et bien.",
+c1t:"Réparation",c2t:"Dépannage",c3t:"Petits travaux",c4t:"Montage et installation",
+c1:["Meubles et menuiseries","Serrures, portes, volets","Petit électroménager","Remise en état avant arrivée des hôtes"],
+c2:["Intervention rapide","Fuites et petits problèmes de plomberie","Éclairage et prises","Dépannage de dernière minute"],
+c3:["Fixations et accrochages","Joints, peinture de retouche","Ajustements et finitions","Entretien courant de chalets"],
+c4:["Meubles et rangements","Étagères, TV, miroirs","Équipements de cuisine et salle de bain","Matériel de ski et de sport"],
+hTitle:"Comment ça marche",hSub:"Simple, rapide, sans surprise.",s1t:"Vous écrivez ou appelez",s1p:"Décrivez le problème par WhatsApp, avec une photo si possible.",s2t:"On vous répond vite",s2p:"Estimation claire et créneau d'intervention, urgences en priorité.",s3t:"C'est réglé",s3p:"Intervention soignée, chalet ou appartement laissé propre.",
+aTitle:"Où intervenons-nous ?",aSub:"Dans toute la Vallée des Belleville.",aOther:"Autres hameaux sur demande",
+fTitle:"Demander un devis",fSub:"Remplissez ce formulaire : il ouvre WhatsApp avec votre message déjà rédigé.",fName:"Nom",fPlace:"Lieu (station, résidence, chalet)",fType:"Type d'intervention",fMsg:"Détails",fSend:"Envoyer par WhatsApp",fOpen:"Ouvrir WhatsApp",fNote:"Vous préférez parler ? Appelez le +33 6 69 18 56 19.",
+o1:"Réparation",o2:"Dépannage urgent",o3:"Petits travaux",o4:"Montage / installation",o5:"Autre",legal:"SIRET : [à compléter] · Assurance responsabilité civile professionnelle : [à compléter]",
+wa:"Bonjour RW Multiservices, je souhaite un devis.",lN:"Nom",lP:"Lieu",lT:"Type",lM:"Détails"},
+en:{season:"Winter 2026/27",h1:"A reliable helping hand in the Belleville Valley.",lead:"Repairs, troubleshooting, small jobs, assembly and installation for homeowners, seasonal renters, chalet managers and businesses.",call:"Call",
+sTitle:"Our services",sSub:"One person to call for everything that needs sorting quickly and properly.",
+c1t:"Repair",c2t:"Troubleshooting",c3t:"Small jobs",c4t:"Assembly & installation",
+c1:["Furniture and woodwork","Locks, doors, shutters","Small appliances","Get-ready fixes before guests arrive"],
+c2:["Fast call-outs","Leaks and minor plumbing issues","Lighting and sockets","Last-minute fixes"],
+c3:["Fixings and hanging","Sealant and touch-up paint","Adjustments and finishing","Routine chalet upkeep"],
+c4:["Furniture and storage","Shelves, TVs, mirrors","Kitchen and bathroom fittings","Ski and sports equipment"],
+hTitle:"How it works",hSub:"Simple, quick, no surprises.",s1t:"You message or call",s1p:"Describe the problem on WhatsApp, with a photo if you can.",s2t:"We reply fast",s2p:"A clear estimate and a time slot, urgent jobs first.",s3t:"It's sorted",s3p:"Careful work, and your chalet or apartment left clean.",
+aTitle:"Where do we work?",aSub:"Throughout the Belleville Valley.",aOther:"Other hamlets on request",
+fTitle:"Request a quote",fSub:"Fill in this form: it opens WhatsApp with your message ready to send.",fName:"Name",fPlace:"Location (resort, residence, chalet)",fType:"Type of job",fMsg:"Details",fSend:"Send via WhatsApp",fOpen:"Open WhatsApp",fNote:"Prefer to talk? Call +33 6 69 18 56 19.",
+o1:"Repair",o2:"Urgent troubleshooting",o3:"Small jobs",o4:"Assembly / installation",o5:"Other",legal:"SIRET: [to be completed] · Professional liability insurance: [to be completed]",
+wa:"Hello RW Multiservices, I would like a quote.",lN:"Name",lP:"Location",lT:"Type",lM:"Details"}};
+var cur="fr";
+function setLang(l){cur=l;var t=T[l];document.documentElement.lang=l;
+document.querySelectorAll("[data-i]").forEach(function(e){if(t[e.dataset.i]!=null)e.textContent=t[e.dataset.i]});
+document.querySelectorAll("[data-list]").forEach(function(u){u.innerHTML="";t[u.dataset.list].forEach(function(x){var li=document.createElement("li");li.textContent=x;u.appendChild(li)})});
+document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+try{localStorage.setItem("rwlang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+var q=(location.search.match(/lang=(fr|en)/)||[])[1],s=null;try{s=localStorage.getItem("rwlang")}catch(e){}
+setLang(q||s||((navigator.language||"fr").slice(0,2)==="fr"?"fr":"en"));
+document.getElementById("f").onsubmit=function(e){e.preventDefault();var f=e.target,t=T[cur];
+var m=t.wa+"\n"+t.lN+": "+f.n.value+"\n"+t.lP+": "+f.p.value+"\n"+t.lT+": "+f.t.value+"\n"+t.lM+": "+f.m.value;
+var u="https://wa.me/33669185619?text="+encodeURIComponent(m),a=document.getElementById("wo");a.href=u;a.hidden=false;try{window.open(u,"_blank")}catch(x){}};
+</script>
+</body>
+</html>
